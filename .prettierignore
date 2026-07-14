@@ -1,0 +1,11 @@
+node_modules
+dist
+build
+coverage
+logs
+*.lock
+package-lock.json
+.next
+.expo
+docker/data
+backend/prisma/migrations
