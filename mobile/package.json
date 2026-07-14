@@ -1,0 +1,19 @@
+{
+  "name": "@novashop/mobile",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Cliente móvil NovaShop — React Native Expo (estructura preparada)",
+  "main": "index.js",
+  "scripts": {
+    "start": "echo \"Expo app not initialized yet. Run expo init when ready.\"",
+    "lint": "echo \"No lint configured for mobile stub\"",
+    "lint:fix": "echo \"No lint configured for mobile stub\"",
+    "typecheck": "echo \"No typecheck for mobile stub\"",
+    "test": "echo \"No tests for mobile stub\"",
+    "build": "echo \"Mobile package is a structural stub\""
+  },
+  "dependencies": {},
+  "devDependencies": {
+    "typescript": "^5.7.3"
+  }
+}
